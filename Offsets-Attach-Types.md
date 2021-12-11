@@ -1,2 +1,5 @@
-## Character
-## Weapon
+# Character
+### Possessed character
+
+# Weapon
+### Equipped weapon
