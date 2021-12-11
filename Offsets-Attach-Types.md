@@ -1,2 +1,2 @@
-* Character
-* Weapon
+# Character
+# Weapon
